@@ -1,0 +1,35 @@
+# Git Setup Commands for School Staff Project
+# Run these commands in order from your project root
+
+# 1. Stage all changes
+git add .
+
+# 2. Commit with descriptive message
+git commit -m "Add complete School Staff platform with landing pages and pricing
+
+- Add navigation and footer components
+- Implement For Schools page with hero, features, and testimonials
+- Implement For Teachers page with hero and benefits
+- Add Platform page showcasing features
+- Add Pricing page with transparent tier structure
+- Implement Get Started and Sign In forms with role selection
+- Add shared components (Hero, CTA, testimonials, etc.)
+- Configure Tailwind CSS with custom design tokens
+- Set up typography with Sora, Source Serif 4, Manrope, and JetBrains Mono
+- Add Framer Motion animations throughout"
+
+# 3. Add your GitHub remote (REPLACE WITH YOUR ACTUAL URL)
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+
+# 4a. Push to GitHub (keeping 'master' branch)
+git push -u origin master
+
+# OR
+
+# 4b. Rename to 'main' and push (modern convention)
+git branch -M main
+git push -u origin main
+
+# Verify everything worked
+git status
+git remote -v
